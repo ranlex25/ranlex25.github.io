@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FEDPAZCO - Fundación para el Emprendimiento, Desarrollo y Paz del Pacífico Colombiano</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0056b3;
+            --secondary: #f9a825;
+            --accent: #00a896;
+            --light: #f8f9fa;
+            --dark: #343a40;
+            --text: #2c3e50;
+            --white: #ffffff;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        body {
+            color: var(--text);
+            line-height: 1.6;
+            background-color: var(--light);
+            overflow-x: hidden;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        section {
+            padding: 80px 0;
+        }
+        
+        h1, h2, h3, h4 {
+            margin-bottom: 20px;
+            color: var(--primary);
+            font-weight: 700;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary), #003d82);
+            color: var(--white);
+            padding: 14px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 86, 179, 0.2);
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 86, 179, 0.3);
+        }
+        
+        .btn-secondary {
+            background: linear-gradient(135deg, var(--secondary), #e59400);
+            box-shadow: 0 4px 15px rgba(249, 168, 37, 0.2);
+        }
+        
+        .btn-secondary:hover {
+            box-shadow: 0 8px 20px rgba(249, 168, 37, 0.3);
+        }
+        
+        /* Header */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            padding: 15px 0;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 28px;
+            font-weight: 800;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo span {
+            color: var(--secondary);
+            margin-left: 5px;
+        }
+        
+        .logo i {
+            margin-right: 10px;
+            font-size: 32px;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 30px;
+            position: relative;
+        }
+        
+        nav ul li a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: color 0.3s;
+            position: relative;
+        }
+        
+        nav ul li a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            left: 0;
+            bottom: -5px;
+            transition: width 0.3s;
+        }
+        
+        nav ul li a:hover {
+            color: var(--primary);
+        }
+        
+        nav ul li a:hover:after {
+            width: 100%;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.9)), url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-1.2.1&auto=format&fit=crop&w=1500&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: var(--text);
+            margin-top: 0;
+            position: relative;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+            animation: fadeIn 1.5s ease;
+        }
+        
+        .hero h1 {
+            font-size: 3.2rem;
+            margin-bottom: 20px;
+            color: var(--primary);
+            font-weight: 800;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 1.4rem;
+            margin-bottom: 40px;
+            color: var(--text);
+            font-weight: 500;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Section Titles */
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+        
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            border-radius: 2px;
+        }
+        
+        .section-title p {
+            max-width: 700px;
+            margin: 20px auto 0;
+            color: var(--text);
+        }
+        
+        /* Mission Vision */
+        .mission-vision {
+            background-color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .mission-vision:before {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: rgba(0, 86, 179, 0.05);
+            top: -150px;
+            left: -150px;
+        }
+        
+        .mission-vision:after {
+            content: '';
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: rgba(249, 168, 37, 0.05);
+            bottom: -100px;
+            right: -100px;
+        }
+        
+        .mv-container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .mv-box {
+            flex: 1;
+            min-width: 300px;
+            padding: 40px;
+            background: var(--white);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease;
+            border-top: 5px solid var(--primary);
+        }
+        
+        .mv-box:hover {
+            transform: translateY(-10px);
+        }
+        
+        .mv-box h3 {
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            font-size: 1.5rem;
+        }
+        
+        .mv-box h3 i {
+            margin-right: 15px;
+            font-size: 2rem;
+            color: var(--secondary);
+        }
+        
+        /* Why Pacific */
+        .why-pacific {
+            background: linear-gradient(135deg, #f6f9fc 0%, #e9f2f8 100%);
+            position: relative;
+        }
+        
+        .why-content {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+        
+        .why-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+        
+        .why-item {
+            display: flex;
+            align-items: flex-start;
+            padding: 25px;
+            background: rgba(0, 86, 179, 0.03);
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+        
+        .why-item:hover {
+            transform: translateY(-5px);
+            background: rgba(0, 86, 179, 0.05);
+        }
+        
+        .why-item i {
+            color: var(--primary);
+            font-size: 2rem;
+            margin-right: 20px;
+            flex-shrink: 0;
+        }
+        
+        /* What We Do */
+        .what-we-do {
+            background-color: var(--white);
+        }
+        
+        .activities-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .activity-card {
+            background: var(--white);
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            border-bottom: 5px solid var(--primary);
+        }
+        
+        .activity-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+        
+        .activity-card i {
+            font-size: 3.5rem;
+            color: var(--primary);
+            margin-bottom: 25px;
+            background: linear-gradient(135deg, var(--primary), #003d82);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .activity-card h3 {
+            color: var(--primary);
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+        }
+        
+        /* Values */
+        .values {
+            background: linear-gradient(135deg, #f6f9fc 0%, #e9f2f8 100%);
+        }
+        
+        .values-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+        
+        .value-item {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease;
+        }
+        
+        .value-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .value-item h3 {
+            color: var(--primary);
+            font-size: 1.3rem;
+        }
+        
+        /* Collaborate */
+        .collaborate {
+            background-color: var(--white);
+        }
+        
+        .collaborate-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .option-card {
+            padding: 40px 30px;
+            background: linear-gradient(135deg, #f6f9fc 0%, #e9f2f8 100%);
+            border-radius: 15px;
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+        
+        .option-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+        
+        .option-card i {
+            font-size: 3.5rem;
+            margin-bottom: 25px;
+            background: linear-gradient(135deg, var(--primary), #003d82);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .option-card h3 {
+            color: var(--primary);
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+        }
+        
+        /* Benefits Services */
+        .benefits-services {
+            background: linear-gradient(135deg, #f6f9fc 0%, #e9f2f8 100%);
+        }
+        
+        .bs-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 40px;
+        }
+        
+        .benefits, .services {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+        
+        .benefits h3, .services h3 {
+            color: var(--primary);
+            margin-bottom: 25px;
+            text-align: center;
+            font-size: 1.5rem;
+        }
+        
+        .benefits ul, .services ul {
+            list-style: none;
+        }
+        
+        .benefits li, .services li {
+            margin-bottom: 15px;
+            padding-left: 35px;
+            position: relative;
+        }
+        
+        .benefits li:before, .services li:before {
+            content: "✓";
+            color: var(--primary);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+            font-size: 1.2rem;
+        }
+        
+        /* Contact */
+        .contact {
+            background: linear-gradient(135deg, var(--primary) 0%, #003d82 100%);
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .contact:before {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.05);
+            top: -150px;
+            right: -150px;
+        }
+        
+        .contact:after {
+            content: '';
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.05);
+            bottom: -100px;
+            left: -100px;
+        }
+        
+        .contact .section-title h2 {
+            color: var(--white);
+        }
+        
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .contact-info h3 {
+            color: var(--white);
+            margin-bottom: 25px;
+            font-size: 1.5rem;
+        }
+        
+        .contact-detail {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .contact-detail i {
+            margin-right: 15px;
+            color: var(--secondary);
+            font-size: 1.5rem;
+            width: 30px;
+        }
+        
+        .social-icons {
+            display: flex;
+            margin-top: 30px;
+        }
+        
+        .social-icons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--white);
+            border-radius: 50%;
+            margin-right: 15px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-size: 1.2rem;
+        }
+        
+        .social-icons a:hover {
+            background: var(--secondary);
+            transform: translateY(-3px);
+        }
+        
+        .contact-form {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .contact-form h3 {
+            color: var(--white);
+            margin-bottom: 25px;
+            font-size: 1.5rem;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.9);
+            color: var(--dark);
+            font-size: 1rem;
+        }
+        
+        .form-group textarea {
+            height: 150px;
+            resize: vertical;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: var(--white);
+            padding: 60px 0 20px;
+            text-align: center;
+        }
+        
+        .footer-logo {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            color: var(--white);
+        }
+        
+        .footer-logo span {
+            color: var(--secondary);
+        }
+        
+        .copyright {
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 40px;
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+        
+        /* Responsive */
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero p {
+                font-size: 1.2rem;
+            }
+            
+            nav ul {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+                font-size: 1.5rem;
+                color: var(--primary);
+                background: none;
+                border: none;
+                cursor: pointer;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            section {
+                padding: 60px 0;
+            }
+            
+            .hero {
+                height: auto;
+                padding: 120px 0 80px;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+            
+            .btn {
+                width: 100%;
+                max-width: 300px;
+                text-align: center;
+            }
+            
+            .bs-container {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .container {
+                width: 95%;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .mv-box, .why-content, .benefits, .services {
+                padding: 25px;
+            }
+            
+            .contact-form {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-hands-helping"></i>FEDPAZCO
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#mision-vision">Misión y Visión</a></li>
+                    <li><a href="#que-hacemos">Lo que Hacemos</a></li>
+                    <li><a href="#valores">Valores</a></li>
+                    <li><a href="#colaborar">Colaborar</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="container hero-content">
+            <h1>Fundación para el Emprendimiento, Desarrollo y Paz del Pacífico Colombiano</h1>
+            <p>¡Construyendo oportunidades y transformando realidades!</p>
+            <div class="hero-buttons">
+                <a href="#colaborar" class="btn">Cómo Colaborar</a>
+                <a href="#contacto" class="btn btn-secondary">Contactarnos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Misión y Visión -->
+    <section class="mission-vision" id="mision-vision">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestra Fundación</h2>
+                <p>Comprometidos con el desarrollo sostenible del Pacífico Colombiano</p>
+            </div>
+            <div class="mv-container">
+                <div class="mv-box">
+                    <h3><i class="fas fa-bullseye"></i> Nuestra Misión</h3>
+                    <p>Contribuir al bienestar y desarrollo sostenible de las comunidades del Pacífico colombiano, promoviendo proyectos, programas y actividades en alianza con entidades públicas y privadas, tanto nacionales como internacionales. Nuestra meta es generar un impacto positivo mediante iniciativas que respondan de manera efectiva a las necesidades locales.</p>
+                </div>
+                <div class="mv-box">
+                    <h3><i class="fas fa-eye"></i> Nuestra Visión</h3>
+                    <p>Para el 2030, seremos una fundación reconocida como líder en la gestión de proyectos para el Pacífico colombiano, destacándonos por nuestra capacidad para conectar actores nacionales e internacionales con las comunidades más necesitadas. Implementaremos iniciativas innovadoras y sostenibles que mejoren la calidad de vida de las personas y su entorno.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ¿Por qué el Pacífico Colombiano? -->
+    <section class="why-pacific">
+        <div class="container">
+            <div class="section-title">
+                <h2>¿Por qué el Pacífico Colombiano?</h2>
+                <p>Una región con enorme potencial que enfrenta importantes desafíos</p>
+            </div>
+            <div class="why-content">
+                <p>El Pacífico colombiano es una región rica en biodiversidad y cultura, pero también enfrenta desafíos significativos en términos de desarrollo. A pesar de su enorme potencial, la región ha sufrido históricamente de pobreza, desigualdad y falta de oportunidades.</p>
+                <p>Nuestra fundación se dedica a cambiar esta realidad trabajando para:</p>
+                <div class="why-list">
+                    <div class="why-item">
+                        <i class="fas fa-hands-helping"></i>
+                        <div>Mejorar la calidad de vida de las comunidades afrocolombianas, indígenas o rurales.</div>
+                    </div>
+                    <div class="why-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <div>Fomentar el acceso a la educación, salud y empleo.</div>
+                    </div>
+                    <div class="why-item">
+                        <i class="fas fa-leaf"></i>
+                        <div>Proteger el medio ambiente y promover la sostenibilidad en la región.</div>
+                    </div>
+                    <div class="why-item">
+                        <i class="fas fa-users"></i>
+                        <div>Promover la inclusión social y la equidad de género.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lo que hacemos -->
+    <section class="what-we-do" id="que-hacemos">
+        <div class="container">
+            <div class="section-title">
+                <h2>Lo que Hacemos</h2>
+                <p>Nuestras principales áreas de acción para transformar la región</p>
+            </div>
+            <div class="activities-container">
+                <div class="activity-card">
+                    <i class="fas fa-search"></i>
+                    <h3>Identificación de Oportunidades</h3>
+                    <p>Identificamos programas y proyectos que promuevan el desarrollo integral de las comunidades.</p>
+                </div>
+                <div class="activity-card">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    <h3>Fortalecimiento de Capacidades</h3>
+                    <p>Capacitamos y empoderamos a los líderes comunitarios y a la población en general.</p>
+                </div>
+                <div class="activity-card">
+                    <i class="fas fa-project-diagram"></i>
+                    <h3>Ejecución de Proyectos con Impacto</h3>
+                    <p>Implementamos proyectos de desarrollo económico, social y ambiental.</p>
+                </div>
+                <div class="activity-card">
+                    <i class="fas fa-handshake"></i>
+                    <h3>Colaboración Interinstitucional</h3>
+                    <p>Establecemos alianzas estratégicas con entidades públicas y privadas.</p>
+                </div>
+                <div class="activity-card">
+                    <i class="fas fa-balance-scale"></i>
+                    <h3>Promoción de la Equidad</h3>
+                    <p>Nos aseguramos de que los proyectos favorezcan a grupos vulnerables.</p>
+                </div>
+                <div class="activity-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Monitoreo y Evaluación</h3>
+                    <p>Medimos el impacto de nuestros proyectos y garantizamos transparencia.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Valores -->
+    <section class="values" id="valores">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestros Valores</h2>
+                <p>Los principios que guían nuestro trabajo y compromiso</p>
+            </div>
+            <div class="values-container">
+                <div class="value-item">
+                    <h3>Compromiso Social</h3>
+                    <p>Mejoramos las condiciones de vida de las comunidades con impacto positivo y sostenible.</p>
+                </div>
+                <div class="value-item">
+                    <h3>Inclusión y Equidad</h3>
+                    <p>Fomentamos la participación activa y la igualdad de oportunidades para todos.</p>
+                </div>
+                <div class="value-item">
+                    <h3>Transparencia</h3>
+                    <p>Mantenemos comunicación abierta y uso responsable de los recursos.</p>
+                </div>
+                <div class="value-item">
+                    <h3>Colaboración</h3>
+                    <p>Trabajamos conjuntamente para lograr un desarrollo integral.</p>
+                </div>
+                <div class="value-item">
+                    <h3>Sostenibilidad</h3>
+                    <p>Buscamos equilibrio entre desarrollo social, económico y ambiental.</p>
+                </div>
+                <div class="value-item">
+                    <h3>Innovación</h3>
+                    <p>Exploramos nuevas ideas y soluciones para los desafíos de la región.</p>
+                </div>
+                <div class="value-item">
+                    <h3>Respeto</h3>
+                    <p>Valoramos la riqueza cultural y trabajamos para preservar el entorno natural.</p>
+                </div>
+                <div class="value-item">
+                    <h3>Responsabilidad</h3>
+                    <p>Maximizamos el uso de recursos con altos estándares de calidad.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cómo colaborar -->
+    <section class="collaborate" id="colaborar">
+        <div class="container">
+            <div class="section-title">
+                <h2>¿Cómo Puedes Colaborar?</h2>
+                <p>Únete a nuestra causa y forma parte del cambio</p>
+            </div>
+            <div class="collaborate-options">
+                <div class="option-card">
+                    <i class="fas fa-donate"></i>
+                    <h3>Haz una Donación</h3>
+                    <p>Tu apoyo económico nos permite continuar con nuestros proyectos y mejorar la vida de las comunidades del Pacífico colombiano.</p>
+                </div>
+                <div class="option-card">
+                    <i class="fas fa-hands-helping"></i>
+                    <h3>Voluntariado</h3>
+                    <p>Forma parte de nuestro equipo de voluntarios. Tu tiempo y esfuerzo son fundamentales para fortalecer nuestras actividades.</p>
+                </div>
+                <div class="option-card">
+                    <i class="fas fa-building"></i>
+                    <h3>Alianzas Estratégicas</h3>
+                    <p>Si representas una entidad pública, privada o internacional, puedes colaborar para implementar proyectos conjuntos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beneficios y Servicios -->
+    <section class="benefits-services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Beneficios y Servicios</h2>
+                <p>Lo que ofrecemos a nuestras comunidades y colaboradores</p>
+            </div>
+            <div class="bs-container">
+                <div class="benefits">
+                    <h3>Beneficios de pertenecer a la fundación</h3>
+                    <ul>
+                        <li>Cursos gratuitos o a bajo costo</li>
+                        <li>Participas en proyectos</li>
+                        <li>Puedes ser beneficiario de donaciones</li>
+                        <li>Asesorías contables y jurídicas con descuentos especiales</li>
+                        <li>Asesorías empresariales</li>
+                    </ul>
+                </div>
+                <div class="services">
+                    <h3>Servicios</h3>
+                    <ul>
+                        <li>Capacitaciones en emprendimiento, gestión empresarial, contabilidad, finanzas o educación financiera, manualidades, entre otros para adultos, niños o empresas.</li>
+                        <li>Suscripción planes y eventos para negocios</li>
+                        <li>Suscripción planes y eventos para usuarios</li>
+                        <li>Asesorías en formulación y evaluación de proyectos.</li>
+                        <li>Gestión y preparación para el empleo.</li>
+                        <li>Acompañamiento en creación y formalización de tu negocio o empresa.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contacto</h2>
+                <p>Estamos aquí para responder tus preguntas y escuchar tus ideas</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Información de Contacto</h3>
+                    <div class="contact-detail">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>310 8172929</span>
+                    </div>
+                    <div class="contact-detail">
+                        <i class="fas fa-envelope"></i>
+                        <span>fedpazco@gmail.com</span>
+                    </div>
+                    <div class="contact-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Carrera 113 #19A - 11, Bogotá</span>
+                    </div>
+                    <div class="contact-detail">
+                        <i class="fas fa-id-card"></i>
+                        <span>NIT. 901.548.362 - 2</span>
+                    </div>
+                    
+                    <h3 style="margin-top: 30px;">Síguenos en redes sociales</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Envíanos un mensaje</h3>
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Nombre completo" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Correo electrónico" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Teléfono">
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Tu mensaje" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Enviar mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-logo">FEDPAZCO</div>
+            <p>Fundación para el Emprendimiento, Desarrollo y Paz del Pacífico Colombiano</p>
+            <p>¡Construyendo oportunidades y transformando realidades!</p>
+            <div class="copyright">
+                &copy; 2023 FEDPAZCO - Todos los derechos reservados
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
